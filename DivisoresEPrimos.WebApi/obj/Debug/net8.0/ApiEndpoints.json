@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "DivisoresEPrimos.WebApi.Controllers.FuncoesMatematicasController",
+    "Method": "GetDivisores",
+    "RelativePath": "FuncoesMatematicas/Divisores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numero",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DivisoresEPrimos.WebApi.Dtos.PrimosResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DivisoresEPrimos.WebApi.Controllers.FuncoesMatematicasController",
+    "Method": "GetDivisoresEPrimos",
+    "RelativePath": "FuncoesMatematicas/DivisoresEPrimos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numero",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DivisoresEPrimos.WebApi.Dtos.PrimosEPrimosResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

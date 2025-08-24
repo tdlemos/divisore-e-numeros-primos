@@ -1,0 +1,12 @@
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\bin\Debug\net8.0\DivisoresEPrimos.Application.deps.json
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\bin\Debug\net8.0\DivisoresEPrimos.Application.dll
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\bin\Debug\net8.0\DivisoresEPrimos.Application.pdb
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\DivisoresEPrimos.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\DivisoresEPrimos.Application.AssemblyInfoInputs.cache
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\DivisoresEPrimos.Application.AssemblyInfo.cs
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\DivisoresEPrimos.Application.csproj.CoreCompileInputs.cache
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\DivisoresEPrimos.Application.dll
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\refint\DivisoresEPrimos.Application.dll
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\DivisoresEPrimos.Application.pdb
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\ref\DivisoresEPrimos.Application.dll
+C:\Dev\Old\Dev\github\DivisoresEPrimos\DivisoresEPrimos.Application\obj\Debug\net8.0\DivisoresEPrimos.Application.csproj.AssemblyReference.cache

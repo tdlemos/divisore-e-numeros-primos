@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "UCPM5IQ5Kss=",
+  "success": true,
+  "projectFilePath": "C:\\Dev\\Old\\Dev\\github\\DivisoresEPrimos\\DivisoresEPrimos.Application\\DivisoresEPrimos.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\terci\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\9.0.8\\microsoft.extensions.caching.abstractions.9.0.8.nupkg.sha512",
+    "C:\\Users\\terci\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.8\\microsoft.extensions.primitives.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
